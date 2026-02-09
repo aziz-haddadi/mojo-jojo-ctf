@@ -1,0 +1,32 @@
+What is the MITRE ATT&CK Group ID of the primary actor?
+What are the three most commonly cited aliases for this group (in alphabetical order, comma-separated)?
+Which nation-state is this group attributed to?
+In which specific Microsoft blog post (date + title snippet) was this group first publicly linked to targeting the 2020 US presidential election?(yyy-mm-dd,title)
+What exact Registry Run key name is used for persistence (mimicking a legitimate Dropbox service)?
+What unique proxy/obfuscation infrastructure does the group maintain (full name + acronym)?
+Which CVE was exploited for local privilege escalation in documented campaigns?
+What cloud service API is primarily abused for C2 communications and exfiltration?
+What MITRE technique ID (Txxxx.xxx) corresponds to the use of compromised SOHO routers/IoT/VPS for C2 relay?
+What technique ID (Txxxx) is used for credential theft from installed web browsers (IE/Chrome)?
+What file extension is commonly used in phishing lures with legitimate-looking names?
+What packer/encryption combination is applied to the exploit stage?
+Name the MITRE sub-technique for purchasing domains used in the web-beacon phishing lures.
+In the 2020 campaign, approximately how many compromises were detected by Microsoft?
+What is the earliest documented activity year for this group according to MITRE?
+What MITRE technique ID is used for persistence via Registry Run key?
+What technique ID for using Dropbox for C2 bidirectional communication?
+What technique ID for hiding infrastructure with ORB network?
+What MITRE technique ID for spearphishing links (used with web beacons)?
+How many techniques/sub-techniques are attributed to the group on the MITRE ATT&CK page?
+Name two specific think tanks targeted in the 2020 campaign.
+What executable is abused in the multi-stage payload delivery chain?
+What exact phrase describes the tool used for credential theft from browsers?
+Where are the phishing lures commonly hosted to enable web-beacon tracking?
+What is the main malware family name associated with APT31 that was highlighted in the US DOJ indictment-related technical analyses?
+What is the SHA-256 hash of the oldest publicly linked RAWDOOR dropper sample (2015 submission, referenced in indictment coverage)?
+In the 2020 GitHub + Dropbox-abusing campaign analyzed by Zscaler, what popular legitimate packer was used to bundle the final Python-based backdoor?
+What was the name of the first-stage backdoor family deployed by APT31 against air-gapped industrial control systems in Eastern Europe (circa 2021–2023)?
+What is the name of the other first-stage implant (used in similar industrial/air-gapped campaigns) that supports process enumeration, screenshots, file manipulation, and self-updating?
+Continuing from the 2020 Zscaler analysis: what was the delivery format / category of the initial payload hosted on GitHub that led to the Python backdoor installation?
+Which local privilege escalation CVE did APT31 exploit in a 2017 campaign by replicating an Equation Group technique that later appeared in the wild?
+In post-2023 operations attributed to APT31, what widely known commercial post-exploitation framework have they been observed using cracked / unlicensed versions of?

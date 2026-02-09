@@ -1,0 +1,32 @@
+G0128
+APT31, Violet Typhoon, ZIRCONIUM
+China
+2020-09-10,New cyberattacks targeting U.S. elections
+Dropbox Update Setup
+Operational Relay Box (ORB) network
+CVE-2017-0005
+Dropbox API
+T1584.008
+T1555.003
+.docx
+AES256 algorithm with a SHA1 derived key 
+T1583.001
+nearly 150
+2017
+T1547.001
+T1102.002
+T1665
+T1566.002
+28
+Atlantic Council, Stimson Center
+msiexec.exe
+tool to steal credentials from installed web browsers including Microsoft Internet Explorer and Google Chrome
+GitHub
+RAWDOOR
+c3056e39f894ff73bba528faac04a1fc86deeec57641ad882000d7d40e5874be
+PyInstaller
+FourteenHi
+MeatBall
+malicious MSI installer
+CVE-2017-0005
+Cobalt Strike

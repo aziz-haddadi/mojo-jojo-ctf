@@ -1,0 +1,15 @@
+Fancy Bear
+G0007
+2004
+Russia
+T1557.004
+LoJax
+SAM, SECURITY, SYSTEM
+cipher.exe
+CVE-2017-0144
+IMAP, POP3, SMTP
+T1059.001
+CVE-2022-38028
+Mimikatz
+C:\ProgramData
+Google Drive

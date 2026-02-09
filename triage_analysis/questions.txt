@@ -1,0 +1,18 @@
+What is the disguised original filename of the malware executable that the victim downloaded?
+What is the full URL the victim visited to download the malicious file?
+What fake company/product name is used in the phishing webpage title and content?
+What is the SHA-1 hash of the original downloaded executable flash_player_update.exe?
+What naming pattern does the malware use for its renamed copies after the first execution?
+What folder does the malware use to store most of its dropped files and logs after renaming?
+What PowerShell cmdlet does the malware use to download the second payload?
+What MITRE ATT&CK technique describes downloading via a legitimate Windows background transfer service?
+What is the destination path used for the downloaded stage2 payload?
+What log file in %TEMP% shows that stage2.exe executed successfully?
+What registry value is created for Run-key persistence?
+What scheduled task name is created for persistence?
+What MITRE ATT&CK technique is used for persistence via scheduled task creation?
+What service name is created for persistence?
+What file in the %TEMP%\sysupd folder contains the exfiltration PowerShell script?
+What C2 IP:port is hardcoded in the exfiltration script for HTTP POST uploads?
+What is the name of the file that contains the simulated credential dump?
+What is the number of different executable names related to the malware can you find in Prefetch?

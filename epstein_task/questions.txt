@@ -1,0 +1,18 @@
+What is the IP address of the attacker machine?
+What is the IP address of the victim Windows machine?
+Which name resolution protocols were poisoned in the capture?(format: prot1-prot2..)
+What username appears in the NTLM authentication attempts?
+What share name was successfully accessed via SMB?
+What is the full path of the file that was downloaded from the victim?
+What is the approximate size (in bytes) of the downloaded secret_api.txt file?
+What file was uploaded to the victim during the attack?
+In which folder on the victim was the PowerShell script uploaded?
+What registry path was modified to achieve persistence?
+What is the exact name of the registry value created for persistence?
+What is the command line written into the Run key value?
+What persistence mechanism is implemented by the uploaded PowerShell script?
+What exfiltration method is used by the uploaded PowerShell script?
+What domain name is hardcoded in the script for DNS exfiltration?
+What type of DNS record does the script attempt to query for exfiltration?
+What is one piece of information the script collects and attempts to exfiltrate?(first two ; format : info1-info2)
+What is the name of the temporary log file the script tries to delete?

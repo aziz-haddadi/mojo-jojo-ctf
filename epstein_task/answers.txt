@@ -1,0 +1,18 @@
+192.168.56.103
+192.168.56.106
+LLMNR-NBNS
+Epstein
+C$
+\Users\Public\secret_api.txt
+245
+WindowsUpdateHelper.ps1
+C:\Windows\Temp
+HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
+WindowsUpdateCoreSvc
+powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File C:\Windows\Temp\WindowsUpdateHelper.ps1
+Boot or Logon Autostart
+DNS exfiltration 
+exfil-lab.example.local
+TXT
+Computername-username
+$env:TEMP\wupd.log

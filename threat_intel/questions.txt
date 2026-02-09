@@ -1,0 +1,16 @@
+what is the know name of the APT28 group?
+What is the MITRE ATT&CK Group ID for APT28?
+What year did APT28 become active? (Format: YYYY)
+What is the country of origin for APT28?
+What is the technique ID used by APT28 that involves exploiting open Wi-Fi networks in proximity to targets for initial access? (Format: T####.###)
+What is the name of the UEFI rootkit deployed by APT28?
+What Windows registry hives does APT28 save using the reg save command during credential harvesting? (Format: HIVE1, HIVE2, HIVE3 in alphabetical order)
+What native Microsoft utility does APT28 use to securely wipe files by overwriting deleted data? (Format: utility.exe)
+What is the CVE identifier for the Windows SMB Remote Code Execution vulnerability that APT28 exploited for lateral movement? (Format: CVE-####-####)
+What THREE email protocols has APT28 used for command and control channels? (Format: PROTOCOL1, PROTOCOL2, PROTOCOL3 in alphabetical order)
+What is the technique ID for the specific scripting interpreter that APT28 commonly abuses? (Format: T####.###)
+What is the CVE number for the Windows privilege escalation vulnerability exploited by APT28 in 2022 during their Nearest Neighbor Campaign? (Format: CVE-####-#####)
+APT28 used a specific malware framework for lateral movement that is built into Windows and abused for credential theft — what is its Microsoft common name?
+Where did APT28 stage captured credential information during the Nearest Neighbor Campaign? (Format: C:\DirectoryName)
+What popular cloud storage service has APT28 been observed using to exfiltrate data? (Format: Service Name Service Type)
+

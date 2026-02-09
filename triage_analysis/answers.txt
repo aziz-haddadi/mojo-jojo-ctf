@@ -1,0 +1,18 @@
+flash_player_update.exe
+http://192.168.100.44:8080
+Adobe Flash Player
+58c6d6978c452dae395b2a290d95912ce9e7a505
+PLAYER_CORE_83569.EXE
+C:\Users\teddy\AppData\Local\Temp\sysupd
+Start-BitsTransfer
+T1197
+C:\Windows\Temp\stage2.exe
+stage2_log.txt
+MojoPersist
+MojoTask
+T1053.005
+MojoService
+exfil.ps1
+192.168.100.44:8080
+creds.txt
+4
